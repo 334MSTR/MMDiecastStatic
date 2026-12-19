@@ -1,0 +1,404 @@
+body {
+  margin: 0;
+  background-color: #000000;
+  color: aliceblue;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: rgb(27, 108, 139);
+  font-size: 48px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navlinks {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.navlinks a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.navlinks a:hover {
+  color: #00bcd4;
+}
+
+/*HERO*/
+.hero {
+  background-color: #17191d;
+  padding: 30px;
+  color: white;
+}
+
+.hero img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin-top: 25px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.hero-content p {
+  color: #cccccc;
+  line-height: 1.6;
+}
+
+.hero-content a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #d4a65d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/*GRID*/
+.gridcontainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.gridcontainer img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/*Display grid*/
+.cornergridconatiner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.cornergridconatiner img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/*product grid*/
+.productgrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.productgrid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/*page control*/
+
+.sectioncontrols {
+  width: 100%;
+  padding: 30px 5%;
+  box-sizing: border-box;
+}
+
+.ctrlcontainer {
+  width: 100%;
+}
+
+/* Heading */
+.control-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.control-heading h2 {
+  margin: 0;
+}
+
+/* Search bar */
+.searcontainer {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.searchbar {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  box-sizing: border-box;
+  border: 2px solid white;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+.searchbar:focus {
+  border-color: 2px #ed960b;
+}
+
+.srchbtn {
+  padding: 0 25px;
+  background-color: #26382f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.srchbtn:hover {
+  background-color: #2d6344;
+  transform: scale(1.03);
+}
+
+/* Category buttons */
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.sortbtns {
+  padding: 10px 18px;
+  background-color: #202020;
+  color: #f2f0e9;
+  border: 1px solid #555;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.sortbtns:hover {
+  background-color: grey;
+  transform: scale(1.03);
+}
+
+.sortbtns.active {
+  border-color: #a58a5a;
+  color: #a58a5a;
+}
+/*buy buttons*/
+.buy {
+  font-weight: bold;
+  border-radius: 8px;
+  background-color: darkblue;
+  padding: 10px 17px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.buy:hover {
+  background-color: #73a5c6;
+  transform: scale(1.03);
+}
+
+/*Contact card*/
+.Contact {
+  background-color: #26382f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.Contactbtn {
+  color: #17191d;
+  cursor: pointer;
+  font-size: 22px;
+  font-weight: 700;
+  border-radius: 8px;
+  border: 0;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 25px;
+  background-color: #26382f;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contactbtn:hover {
+  background-color: grey;
+  transform: scale(1.03);
+}
+
+/* WHO ARE WE */
+.history {
+  text-align: center;
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 30px 40px;
+}
+
+.history .heading {
+  color: #a58a5a;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.history p {
+  color: #f2f0e9;
+  line-height: 1.8;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.shop {
+  padding: 12px 28px;
+  background-color: #26382f;
+  color: white;
+  border: 1px solid #a58a5a;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.shop:hover {
+  background-color: #a58a5a;
+  transform: scale(1.03);
+}
+
+.location {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  padding: 60px 8%;
+}
+
+.image1 img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.loctext h1 {
+  color: #a58a5a;
+  margin-bottom: 20px;
+}
+
+.loctext p {
+  color: #f2f0e9;
+  line-height: 1.8;
+}
+
+.webuy {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 50px;
+  padding: 60px 8%;
+}
+
+.webuy h2 {
+  grid-column: 1;
+  grid-row: 1;
+  color: #a58a5a;
+  margin-bottom: 20px;
+}
+
+.webuy p {
+  grid-column: 1;
+  grid-row: 2;
+  color: #f2f0e9;
+  line-height: 1.8;
+}
+
+.image2 {
+  grid-column: 2;
+  grid-row: 1 / 3;
+}
+
+.image2 img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/*OUR COMMITMENT*/
+
+.commitment {
+  text-align: center;
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px;
+}
+
+.commitment h2 {
+  color: #a58a5a;
+  margin-bottom: 20px;
+}
+
+.commitment p {
+  color: #f2f0e9;
+  line-height: 1.8;
+}
+
+/* CONTACT SECTION */
+
+.Contact {
+  text-align: center;
+  padding: 45px 20px;
+  background-color: #26382f;
+}
+
+.Contact p {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.Contactbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 25px;
+  background-color: white;;
+  color: black;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.Contactbtn:hover {
+  background-color: grey;
+  transform: scale(1.03);
+}
