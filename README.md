@@ -35,3 +35,8 @@ MM Diecast is a static ecommerce style website developed to showcase diecast mod
 
 3. Open `index.html` in your browser.
 Or se the VS Code Live Server extension.
+
+#### Link to live site
+
+Find the live hosted site here https://mmdiecast.netlify.app
+
